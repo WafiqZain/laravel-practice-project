@@ -108,7 +108,7 @@ class StudentController extends Controller
             ->route('students.index')
             ->with('success', 'Student updated successfully!');
     }
-
+    
     //Delete student registration
     public function destroy($id)
     {
@@ -166,7 +166,7 @@ class StudentController extends Controller
             $query->where('department_id', $request->department_id);
         }
 
-        //Sorting
+        //Sorting the table content
         $sort = $request->input('sort', 'id');
         $direction = $request->input('direction', 'asc');
 
